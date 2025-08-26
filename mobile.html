@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>E-Shop | Mobiles</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: #f8f8f8;
+      text-align: center;
+    }
+
+    h1 {
+      color: #333;
+    }
+
+    .models-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .model {
+      background-color: #fff;
+      padding: 15px;
+      border-radius: 10px;
+      width: 180px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .model img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .model p {
+      margin: 5px 0;
+      font-weight: bold;
+    }
+
+    .price {
+      font-weight: bold;
+      color: red;
+    }
+
+    .original-price {
+      text-decoration: line-through;
+      color: gray;
+      margin-right: 5px;
+    }
+
+    .cart-btn {
+      display: inline-block;
+      margin-top: 5px;
+      padding: 8px 12px;
+      background-color: #0071e3;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    .cart-btn:hover {
+      background-color: #005bb5;
+    }
+  </style>
+</head>
+<body>
+   <header class="subbar">
+    <button class="back" onclick="history.back()">←</button>
+    <h1>MOBILES</h1>
+  </header>
+<h1> Mobile Models</h1>
+
+  <div class="models-container">
+    <div class="model">
+      <img src="images/apple1.jfif" alt="Apple Model 1">
+      <p>i iPhone 16 pro max 256GB</p>
+      <p><span class="original-price">M.R.P:₹1,44,900</span><span class="price">₹1,33,900</span></p>
+       <button class="cart-btn" onclick="addToCart('i iPhone 16 pro max 256GB< ',133900, 'images/apple1.jfif')">Add to Cart</button>
+    </div>
+    <div class="model">
+      <img src="images/apple2.jpg" alt="Apple Model 2">
+      <p>Apple iPhone 13 Pro(128GB)</p>
+      <p><span class="original-price">M.R.P:86,500</span><span class="price">₹72,999</span></p>
+      <button class="cart-btn" onclick="addToCart('Apple iPhone 13 Pro(128GB)</ ',72999, 'images/apple2.jpg')">Add to Cart</button>
+    </div>
+    <div class="model">
+      <img src="images/apple3.jpg" alt="Apple Model 3">
+      <p>Apple iPhone 15(128GB)</p>
+      <p><span class="original-price">M.R.P:₹99,000</span><span class="price">₹93,499</span></p>
+       <button class="cart-btn" onclick="addToCart('Apple iPhone 15(128GB)',93499, 'images/apple3.jpg')">Add to Cart</button>
+    </div>
+    <div class="model">
+      <img src="images/apple4.jpg" alt="Apple Model 4">
+      <p>Apple iPhone 12 Pro(256GB)</p>
+      <p><span class="original-price">M.R.P:₹88,500</span><span class="price">₹79,999</span></p>
+  <button class="cart-btn" onclick="addToCart('Apple iPhone 12 Pro(256GB) ',79999, 'images/apple4.jpg')">Add to Cart</button>
+    </div>
+    <div class="model">
+      <img src="images/apple5.jpg" alt="Apple Model 5">
+      <p>Apple iPhone 11 (168GB)</p>
+      <p><span class="original-price">M.R.P:₹48,999</span><span class="price">₹45,500</span></p>
+        <button class="cart-btn" onclick="addToCart('Apple iPhone 11 (168GB) ',45500, 'images/apple5.jpg')">Add to Cart</button>
+    </div>
+    <div class="model"> 
+      <img src="images/apple6.jpg" alt="Apple Model 6">
+      <p>Apple iPhone 11 Pro (128GB)</p>
+      <p><span class="original-price">M.R.P:₹64,999</span><span class="price">₹63,999</span></p>
+        <button class="cart-btn" onclick="addToCart('Apple iPhone 11 Pro (128GB) ',63999, 'images/apple6.jpg')">Add to Cart</button>
+    </div>
+    <div class="model">
+      <img src="images/apple7.jpg" alt="Apple Model 7">
+      <p>Apple iPhone SE (72GB)</p>
+      <p><span class="original-price">M.R.P:₹42,000</span><span class="price">₹39,999</span></p>
+        <button class="cart-btn" onclick="addToCart('Apple iPhone SE (72GB) ',39999, 'images/apple7.jpg')">Add to Cart</button>
+    </div>
+    <div class="model">
+      <img src="images/apple8.jpg" alt="Apple Model 8">
+      <p>Apple iPhone XR (128GB)</p>
+      <p><span class="original-price">M.R.P:₹36,599</span><span class="price">₹29,499</span></p>
+      <button class="cart-btn" onclick="addToCart('Apple iPhone XR (128GB) ',29499, 'images/apple8.jpg')">Add to Cart</button>
+    </div>
+    <div class="model">
+      <img src="images/img9.jpg" alt="Apple Model 8">
+      <p>Oneplus Nord 5</p>
+      <p><span class="original-price">M.R.P:32,399</span><span class="price">₹28,499</span></p>
+        <button class="cart-btn" onclick="addToCart('Oneplus Nord 5 ',28499, 'images/img9.jpg')">Add to Cart</button>
+    </div>
+    <div class="model">
+      <img src="images/img10.jpg" alt="Apple Model 8">
+      <p>lava pro</p>
+      <p><span class="original-price">M.R.P:₹18,599</span><span class="price">₹15,499</span></p>
+       <button class="cart-btn" onclick="addToCart('lava pro ',15499, 'images/img10.jpg')">Add to Cart</button>
+    </div>
+    <div class="model">
+      <img src="images/img11.jpg" alt="Apple Model 8">
+      <p>Samsung galaxy M05</p>
+      <p><span class="original-price">M.R.P:₹14,999</span><span class="price">₹11,699</span></p>
+        <button class="cart-btn" onclick="addToCart('Samsung galaxy M05 ',11699, 'images/img11.jpg')">Add to Cart</button>
+    </div>
+    <div class="model">
+      <img src="images/img12.jpg" alt="Apple Model 8">
+      <p>lava (64GB)</p>
+      <p><span class="original-price">M.R.P:12,500</span><span class="price">9,999</span></p>
+        <button class="cart-btn" onclick="addToCart('lava (64GB)',9999, 'images/img12.jpg')">Add to Cart</button>
+    </div>
+    <div class="model">
+      <img src="images/img13.jpg" alt="Apple Model 8">
+      <p>lava bold N1</p>
+      <p><span class="original-price">M.R.P:₹18,999</span><span class="price">₹13,799</span></p>
+        <button class="cart-btn" onclick="addToCart('lava bold N1 ',13799, 'images/img13.jpg')">Add to Cart</button>
+    </div>
+    <div class="model">
+      <img src="images/img14.jpg" alt="Apple Model 8">
+      <p>Samsung galaxy A55</p>
+      <p><span class="original-price">M.R.P:₹10,999</span><span class="price">₹7,998</span></p>
+        <button class="cart-btn" onclick="addToCart('Samsung galaxy A55 ',7998, 'images/img14.jpg')">Add to Cart</button>
+    </div>
+    <div class="model">
+      <img src="images/img15.jpg" alt="Apple Model 8">
+      <p>Realme NARZO 80 lite</p>
+      <p><span class="original-price">M.R.P:₹8,599</span><span class="price">₹7,499</span></p>
+       <button class="cart-btn" onclick="addToCart('Realme NARZO 80 lite ',7499, 'images/img15.jpg')">Add to Cart</button>
+    </div>
+    <div class="model">
+      <img src="images/img16.jpg" alt="Apple Model 8">
+      <p>Redmi A4 5G</p>
+      <p><span class="original-price">M.R.P:₹17,999</span><span class="price">₹13,499</span></p>
+        <button class="cart-btn" onclick="addToCart('Redmi A4 5G ',13499, 'images/img16.jpg')">Add to Cart</button>
+    </div>
+    <div class="model">
+      <img src="images/img17.jpg" alt="Apple Model 8">
+      <p>Realme NARZO 80X 5G</p>
+      <p><span class="original-price">M.R.P:₹15,599</span><span class="price">₹12,499</span></p>
+        <button class="cart-btn" onclick="addToCart('Realme NARZO 80X 5G ',12499, 'images/img17.jpg')">Add to Cart</button>
+    </div>
+    <div class="model">
+      <img src="images/img18.jpg" alt="Apple Model 8">
+      <p>lava 03 Pro</p>
+      <p><span class="original-price">M.R.P:₹8,599</span><span class="price">₹6,699</span></p>
+        <button class="cart-btn" onclick="addToCart('lava 03 Pro',6699, 'images/img18.jpg')">Add to Cart</button>
+    </div>
+  </div><nav class="bottom-nav">
+    <a href="index.html">🏠 Home</a>
+    <a href="cart.html" id="cartBtn">🛒 Cart</a>
+    <a href="menu.html" id="menuBtn">☰ Menu</a>
+  </nav>
+</body>
+</html>
